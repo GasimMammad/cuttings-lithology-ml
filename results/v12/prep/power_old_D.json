@@ -1,0 +1,150 @@
+{
+ "per_well": [
+  {
+   "pred": "T1_J",
+   "well": "34_4-6",
+   "n": 205,
+   "n_kept": 205,
+   "rho": 0.254,
+   "p": 0.005,
+   "null_sd": 0.091,
+   "null_q95": 0.124
+  },
+  {
+   "pred": "T1_J",
+   "well": "34_7-10",
+   "n": 151,
+   "n_kept": 151,
+   "rho": 0.33,
+   "p": 0.005,
+   "null_sd": 0.067,
+   "null_q95": 0.109
+  },
+  {
+   "pred": "T1_J",
+   "well": "34_7-4",
+   "n": 174,
+   "n_kept": 174,
+   "rho": 0.527,
+   "p": 0.005,
+   "null_sd": 0.086,
+   "null_q95": 0.152
+  },
+  {
+   "pred": "T1_J",
+   "well": "34_7-9",
+   "n": 175,
+   "n_kept": 137,
+   "rho": 0.509,
+   "p": 0.005,
+   "null_sd": 0.171,
+   "null_q95": 0.221
+  },
+  {
+   "pred": "T1_J",
+   "well": "34_8-3",
+   "n": 142,
+   "n_kept": 137,
+   "rho": 0.557,
+   "p": 0.005,
+   "null_sd": 0.169,
+   "null_q95": 0.291
+  },
+  {
+   "pred": "T1_J",
+   "well": "34_8-3_A",
+   "n": 44,
+   "n_kept": 30,
+   "rho": 0.815,
+   "p": 0.005,
+   "null_sd": 0.151,
+   "null_q95": -0.319
+  },
+  {
+   "pred": "pred_J",
+   "well": "34_4-6",
+   "n": 205,
+   "n_kept": 205,
+   "rho": 0.269,
+   "p": 0.005,
+   "null_sd": 0.086,
+   "null_q95": 0.131
+  },
+  {
+   "pred": "pred_J",
+   "well": "34_7-10",
+   "n": 151,
+   "n_kept": 151,
+   "rho": 0.245,
+   "p": 0.005,
+   "null_sd": 0.073,
+   "null_q95": 0.115
+  },
+  {
+   "pred": "pred_J",
+   "well": "34_7-4",
+   "n": 174,
+   "n_kept": 174,
+   "rho": 0.477,
+   "p": 0.005,
+   "null_sd": 0.085,
+   "null_q95": 0.155
+  },
+  {
+   "pred": "pred_J",
+   "well": "34_7-9",
+   "n": 175,
+   "n_kept": 137,
+   "rho": 0.609,
+   "p": 0.005,
+   "null_sd": 0.185,
+   "null_q95": 0.263
+  },
+  {
+   "pred": "pred_J",
+   "well": "34_8-3",
+   "n": 142,
+   "n_kept": 137,
+   "rho": 0.582,
+   "p": 0.005,
+   "null_sd": 0.168,
+   "null_q95": 0.227
+  },
+  {
+   "pred": "pred_J",
+   "well": "34_8-3_A",
+   "n": 44,
+   "n_kept": 30,
+   "rho": 0.669,
+   "p": 0.005,
+   "null_sd": 0.107,
+   "null_q95": -0.321
+  }
+ ],
+ "null_sd_median": 0.109,
+ "null_sd_range": [
+  0.07,
+  0.178
+ ],
+ "k=sd*sqrt(n) median": 1.197,
+ "power one well n=100 rho=0.2": 0.51,
+ "power one well n=100 rho=0.3": 0.805,
+ "power one well n=150 rho=0.2": 0.656,
+ "power one well n=150 rho=0.3": 0.923,
+ "power one well n=231 rho=0.2": 0.814,
+ "power one well n=231 rho=0.3": 0.985,
+ "power one well n=327 rho=0.2": 0.915,
+ "power one well n=327 rho=0.3": 0.998,
+ "power Fisher+both>0 nA=100 nB=150 rho=0.2": 0.79,
+ "power replicated (both p<=.05) nA=100 nB=150 rho=0.2": 0.334,
+ "power Fisher+both>0 nA=100 nB=150 rho=0.3": 0.98,
+ "power replicated (both p<=.05) nA=100 nB=150 rho=0.3": 0.745,
+ "power Fisher+both>0 nA=150 nB=200 rho=0.2": 0.9,
+ "power replicated (both p<=.05) nA=150 nB=200 rho=0.2": 0.501,
+ "power Fisher+both>0 nA=150 nB=200 rho=0.3": 0.997,
+ "power replicated (both p<=.05) nA=150 nB=200 rho=0.3": 0.895,
+ "power Fisher+both>0 nA=231 nB=327 rho=0.2": 0.983,
+ "power replicated (both p<=.05) nA=231 nB=327 rho=0.2": 0.746,
+ "power Fisher+both>0 nA=231 nB=327 rho=0.3": 1.0,
+ "power replicated (both p<=.05) nA=231 nB=327 rho=0.3": 0.983
+}

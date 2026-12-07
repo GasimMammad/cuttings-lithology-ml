@@ -1,0 +1,369 @@
+{
+ "reproduce_v7_pred_RD_max_abs_diff": 1.3100631690576847e-14,
+ "LOWO network circ_null_p": {
+  "24_9-3": 0.005,
+  "24_9-4": 0.01,
+  "34_4-6": 0.005,
+  "34_4-7": 0.005,
+  "34_7-1": 0.0149,
+  "34_7-10": 0.005,
+  "34_7-4": 0.005,
+  "34_7-6": 0.005,
+  "34_7-9": 0.005,
+  "34_8-3": 0.4279,
+  "34_8-3_A": 0.0149
+ },
+ "LOWO network n_wells_circ_p<=0.05": 10,
+ "LOWO pixel pick": {
+  "24_9-3": "bright_lowsat_frac",
+  "24_9-4": "bright_lowsat_frac",
+  "34_4-6": "bright_lowsat_frac",
+  "34_4-7": "bright_lowsat_frac",
+  "34_7-1": "bright_lowsat_frac",
+  "34_7-10": "bright_lowsat_frac",
+  "34_7-4": "bright_lowsat_frac",
+  "34_7-6": "bright_lowsat_frac",
+  "34_7-9": "bright_lowsat_frac",
+  "34_8-3": "bright_lowsat_frac",
+  "34_8-3_A": "bright_lowsat_frac"
+ },
+ "grouped network circ_null_p": {
+  "24_9-3": 0.005,
+  "24_9-4": 0.01,
+  "34_4-6": 0.005,
+  "34_4-7": 0.005,
+  "34_7-1": 0.0149,
+  "34_7-10": 0.005,
+  "34_7-4": 0.005,
+  "34_7-6": 0.005,
+  "34_7-9": 0.005,
+  "34_8-3": 0.5721,
+  "34_8-3_A": 0.0249
+ },
+ "grouped network n_wells_circ_p<=0.05": 10,
+ "grouped pixel pick": {
+  "24_9-3": "bright_lowsat_frac",
+  "24_9-4": "bright_lowsat_frac",
+  "34_4-6": "bright_lowsat_frac",
+  "34_4-7": "bright_lowsat_frac",
+  "34_7-1": "bright_lowsat_frac",
+  "34_7-10": "bright_lowsat_frac",
+  "34_7-4": "bright_lowsat_frac",
+  "34_7-6": "bright_lowsat_frac",
+  "34_7-9": "bright_lowsat_frac",
+  "34_8-3": "bright_lowsat_frac",
+  "34_8-3_A": "bright_lowsat_frac"
+ },
+ "LOWO network": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.3205,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.18,
+    0.493
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.3902,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.19,
+    0.495
+   ]
+  }
+ },
+ "LOWO features15": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.2968,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.154,
+    0.328
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.2969,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.186,
+    0.369
+   ]
+  }
+ },
+ "LOWO mean_colour": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.235,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.151,
+    0.377
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.2465,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.16,
+    0.377
+   ]
+  }
+ },
+ "LOWO network hit20": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.4118,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.333,
+    0.528
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.3955,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.333,
+    0.528
+   ]
+  }
+ },
+ "LOWO network FE/Al": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.2789,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.05,
+    0.395
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.2764,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.147,
+    0.404
+   ]
+  }
+ },
+ "LOWO network CA/Al": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.1914,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.142,
+    0.246
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.1936,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.139,
+    0.263
+   ]
+  }
+ },
+ "LOWO pixel count (nested pick)": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.2962,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.208,
+    0.385
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.2837,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.208,
+    0.395
+   ]
+  }
+ },
+ "grouped network": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.3205,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.168,
+    0.493
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.3902,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.19,
+    0.495
+   ]
+  }
+ },
+ "grouped features15": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.2968,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.159,
+    0.328
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.2969,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.186,
+    0.369
+   ]
+  }
+ },
+ "grouped mean_colour": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.235,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.151,
+    0.377
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.2465,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.16,
+    0.377
+   ]
+  }
+ },
+ "grouped network hit20": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.4,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.333,
+    0.528
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.3955,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.323,
+    0.528
+   ]
+  }
+ },
+ "grouped network FE/Al": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.2527,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.05,
+    0.395
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.2764,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.134,
+    0.404
+   ]
+  }
+ },
+ "grouped network CA/Al": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.1888,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.142,
+    0.246
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.1936,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.139,
+    0.263
+   ]
+  }
+ },
+ "grouped pixel count (nested pick)": {
+  "wellbores": {
+   "n": 11,
+   "median": 0.2962,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95": [
+    0.208,
+    0.385
+   ]
+  },
+  "locations": {
+   "n": 10,
+   "median": 0.2837,
+   "n_pos": 10,
+   "wilcoxon_p": 0.0009765625,
+   "boot95": [
+    0.208,
+    0.395
+   ]
+  }
+ },
+ "LOWO network>features15 paired p (11)": 0.05078125,
+ "LOWO network>features15 paired p (10 loc)": 0.0419921875,
+ "grouped network>features15 paired p (11)": 0.07373046875,
+ "grouped network>features15 paired p (10 loc)": 0.052734375
+}

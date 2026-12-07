@@ -1,0 +1,22 @@
+{
+ "34_8-1": {
+  "tertiary_scaling_bags": 177,
+  "pre_tertiary_bags": 482,
+  "shoes_in_range": [
+   437.0,
+   903.0,
+   1754.0,
+   2379.0
+  ]
+ },
+ "34_8-4_S": {
+  "tertiary_scaling_bags": 116,
+  "pre_tertiary_bags": 667,
+  "shoes_in_range": [
+   417.0,
+   1146.0,
+   2161.0,
+   3662.0
+  ]
+ }
+}

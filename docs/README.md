@@ -26,7 +26,11 @@ end with the review and the changes it required.
 | v8 | More elements; where it works; mud logs below the Cretaceous; fine-tuning seeds | [V8_PLAN](plans/V8_PLAN.md) | [V8_RESULTS](results/V8_RESULTS.md) |
 | v9 | Mud weighting material; twin wells; gamma-ray key | [V9_PLAN](plans/V9_PLAN.md) | [V9_RESULTS](results/V9_RESULTS.md) |
 | v10 | Stratigraphic tops; step response of cuttings | [V10_PLAN](plans/V10_PLAN.md) | [V10_RESULTS](results/V10_RESULTS.md) |
+| v11 | Frozen models in two new wells (34/8-1, 34/8-4 S) against XRF | [V11_PLAN](../results/v11/V11_PLAN.md) (frozen copy) | [V11_RESULTS](results/V11_RESULTS.md) |
+| v12 | The same wells against mud-log sand and cores | [V12_PLAN](../results/v12/V12_PLAN.md) (frozen copy) | [V12_RESULTS](results/V12_RESULTS.md) |
+| Manuscript checks | Sand audit of fourteen gamma-ray candidates, grouped hold-outs, scaling, Si/Al against gamma ray | [sand audit rule](../scripts/first_break/analysis/SAND_AUDIT_RULE.md) | `results/first_break/` |
 
 Commands quoted inside these documents use the layout of the time, with
 scripts in the repository root; the scripts now live in `scripts/` under
-the same names.
+the same names. The v11 and v12 plans are kept with their results, as the
+byte-identical copies that were hashed before each run.

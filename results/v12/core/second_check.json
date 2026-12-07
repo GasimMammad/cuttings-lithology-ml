@@ -1,0 +1,38 @@
+{
+ "34_8-1": {
+  "core": 11,
+  "n_points": 0,
+  "agreement": NaN,
+  "confusion": {
+   "none": {
+    "none": 41
+   }
+  }
+ },
+ "34_8-4_S": {
+  "core": 15,
+  "n_points": 53,
+  "agreement": 0.6415094339622641,
+  "confusion": {
+   "mudstone": {
+    "mudstone": 15,
+    "other": 0,
+    "sandstone": 4
+   },
+   "other": {
+    "mudstone": 6,
+    "other": 0,
+    "sandstone": 4
+   },
+   "sandstone": {
+    "mudstone": 2,
+    "other": 3,
+    "sandstone": 19
+   }
+  }
+ },
+ "wells_with_core_truth": [
+  "34_8-4_S"
+ ],
+ "pass": false
+}

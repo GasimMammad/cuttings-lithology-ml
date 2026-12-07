@@ -76,7 +76,7 @@ Plans, results and notes are indexed in [docs/](docs/README.md).
 │   ├── 01_ … 24_              dissertation (v1)
 │   ├── 25_ … 72_              follow-up (v2 to v10)
 │   ├── v11/, v12/             blind test in two new wells (frozen copies)
-│   ├── first_break/           analyses and figure code for the journal manuscript
+│   ├── first_break/           analyses, figure code and build tools for the journal manuscript
 │   └── verify_frozen.py       checks the frozen copies against their SHA-256 records
 ├── results/                   tables and figures quoted in the results files
 │   ├── v2/ … v12/
@@ -139,11 +139,14 @@ The v11 and v12 scripts are the frozen copies as run. They were run from a
 working folder outside the repository, so the paths inside them point there
 (inputs under `WORK_DIR`), and they are kept unchanged so that their hashes
 still match. The manuscript figure scripts in `scripts/first_break/figures/`
-read the photographs from the data drive.
+read the photographs from the data drive. The tools that build the Word files
+and the layout proof are in `scripts/first_break/build/`
+([how they work](scripts/first_break/build/README.md)); the manuscript they read
+is not in the repository.
 
 ## Use of AI
 
-The code, including the analysis and figure code for the journal manuscript,
+The code, including the analysis, figure and build code for the journal manuscript,
 was written with an AI coding assistant (Claude Code). The mud-log
 tiles, the core photographs and pages of the well reports were analysed by AI
 models, and AI was used to check the plans and every reported number against

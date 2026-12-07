@@ -93,4 +93,7 @@ then code, then a single run, then the write-up.
   `results/first_break/`: the sand audit, grouped hold-outs, the run without
   within-well scaling (0.28, 11 of 11 wells) and the figure code. The
   manuscript itself is not in the repository.
-
+- Build tools for the manuscript added in `scripts/first_break/build/`: the
+  Word builder (submission file, title page with Word's own count, reading
+  copy), the supplement builder, a page-by-page two-column layout proof on a
+  baseline grid, and checks of column alignment and page turns.

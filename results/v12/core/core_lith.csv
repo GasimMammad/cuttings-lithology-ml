@@ -1,0 +1,60 @@
+well,core_no,top_m,bottom_m,lith_raw,class,source_file,page
+34_8-1,,2965.0,2980.0,"lowermost Rannoch Fm: laminated silt/shale, high shale content, Polykladichnus association, pyrite abundant",other,34_8-1_SED_REPORT_1.PDF,8
+34_8-1,,2900.5,2965.0,"Rannoch Fm upper part: sand dominated; hummocky cross-stratified very fine/fine sand, cleaner fine quartz sand above 2950.5",sandstone,34_8-1_SED_REPORT_1.PDF,8
+34_8-1,,2851.0,2900.5,"Etive Fm: fairly clean quartz sand, medium/coarse, trough cross-stratified, fining-upward beds",sandstone,34_8-1_SED_REPORT_1.PDF,9
+34_8-1,,2830.0,2851.0,"Ness Fm: alternating shaly and sandy intervals; thin coarsening-up sands, shale beds laminated",other,34_8-1_SED_REPORT_1.PDF,11
+34_8-1,,2806.0,2830.0,"Tarbert Fm Unit I: four coarsening-upward sequences, shaly bases (laminated/ripples), sandy tops very fine to medium",other,34_8-1_SED_REPORT_1.PDF,12
+34_8-1,,2767.0,2806.0,"Tarbert Fm Unit II: shaly in lower part, grades within few metres into fairly homogeneous fine grained sandstone",sandstone,34_8-1_SED_REPORT_1.PDF,12
+34_8-4_S,1,3005.0,3014.4,"Sandstone (stippled), sandstone and mudstone intraclasts, cross/parallel lamination",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,1,3014.4,3019.67,"mature caliche; grey to red mudstone, roots",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,2,3067.0,3081.5,"Sandstone, laminated/cross-stratified",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,2,3081.5,3084.6,"Mudstone/siltstone with roots (TAEN, ROOTS)",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,3,3096.0,3102.1,"Sandstone, cross-bedded",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,3,3102.1,3110.4,"PALEOSOL, vertical increase in nodule density; rubble",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,3,3110.4,3122.77,"Sandstone, laminated and cross-stratified",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,4,3123.5,3126.3,"Sandstone, cross-stratified",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,4,3126.3,3128.4,mature calcrete; mudstone with roots,other,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,4,3128.4,3138.4,"Sandstone, massive; water-escape ? rubble",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,4,3138.4,3142.6,Mudstone with caliche nodules/roots (calcrete),mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,5,3176.0,3179.4,"Sandstone, cross-stratified",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,5,3179.4,3188.8,"Mudstone, rhizocretions, red/grey, TAENIDIUM, ROOTS",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,6,3190.0,3195.6,"Mudstone (caliche nodules, rhizocretions) with thin siltstone at top",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,6,3195.6,3207.55,"Sandstone, cross-stratified",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,7,3208.0,3210.3,Sandstone,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,7,3210.3,3214.2,"Mudstone grey/red, caliche nodules",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,7,3214.2,3223.3,"Sandstone, laminated/cross-stratified",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,7,3223.3,3224.8,light grey mudstone,mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,7,3224.8,3229.7,"Sandstone, whitish clay matrix",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,7,3229.7,3235.7,"Mudstone colour 5YR (dark reddish brown), rhizocretion",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,8,3255.0,3265.7,"Sandstone, laminated/cross-stratified, mica",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,8,3265.7,3270.4,Mudstone with rhizocretions (red/grey),mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,9,3276.0,3277.5,Sandstone,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,9,3277.5,3285.21,Mudstone with caliche nodules and colour mottling,mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,10,3292.0,3293.8,conglomerate / carbonate-cemented bed (lag),other,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,10,3293.8,3301.2,"massive sst., moderate sorting; extraclasts",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,10,3301.2,3301.8,carbonate-cemented bed,other,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,10,3301.8,3305.0,"caliche-bed; mudstone, red/grey",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,10,3305.0,3317.69,"Sandstone, trough cross-stratified; rubble",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,11,3319.0,3326.5,Sandstone; pause-plane; laminated,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,11,3326.5,3332.4,Mudstone/siltstone with rhizocretions (caliche nodules),mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,12,3333.0,3347.9,Sandstone with clay-filled rootcasts; massive sst.; well-laminated sequence,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,12,3347.9,3351.0,Mudstone/silty sandstone with rhizocretions; whitish clay matrix,mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,12,3351.0,3358.55,"Sandstone, poor sorting",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,13,3385.0,3402.1,Sandstone; large rhizocretions (pause plane); laminated,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,13,3402.1,3402.5,conglomeratic lag,other,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,13,3402.5,3408.6,"Mudstone, rhizocretions; mudstone colours 2.5 Y 3/4, 7.5 YR 4/10; Taenidium burrows",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,13,3408.6,3412.0,Sandstone,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,14,3412.0,3414.0,Sandstone,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,14,3414.0,3419.4,Mudstone/siltstone with rhizocretions,mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,14,3419.4,3438.82,massive sst.; numerous carbonaceous drapes; rubble,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,15,3439.0,3442.8,Sandstone; Taenidium / Planolites trace fossils,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,15,3442.8,3446.8,"Mudstone, rhizocretions",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,15,3446.8,3448.8,Sandstone,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,15,3448.8,3451.3,"Mudstone, red/grey",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,15,3451.3,3457.0,"Sandstone, laminated",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,15,3457.0,3458.3,carbonate-cemented bed (limestone symbol),other,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,15,3458.3,3460.3,Sandstone; twigs,sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,15,3460.3,3465.55,"Mudstone, rhizocretions; mudstone colours 5 YR 3/2, 10 R 3/3, 2.5 YR 3/2",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,16,3466.0,3470.3,"Sandstone, cross-stratified",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,16,3470.3,3483.46,"Mudstone, brick red (10 R 3/3) / grey (5 Y 5/1), caliche nodules, colour mottling, varves at base (2.5 Y 4/10 dark grey)",mudstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1
+34_8-4_S,17,4044.0,4071.5,"Greenish grey fine-gr. sst., well-sorted and completely massive; red oxidation spots",sandstone,34_8-4_S_CORE_DESC_1991-09-30_REPORT_1_ENCL_1.PDF,1

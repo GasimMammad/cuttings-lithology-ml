@@ -1,0 +1,16 @@
+{
+ "V11_PLAN.md": "35ff0b69cd07241f40b3073d317ec2f24b084cd403654382a263dad4db19e8ae",
+ "score_v11.py": "98191101a6129a49e9bb640091173b7b215c93f447117bd6b46aedd5df661e3f",
+ "extract_v11.py": "3d791d1a474aefebb6fa32205289905185975f739d611b531756b8561588267b",
+ "label_zones.json": "0bc2a1bbee848420a67c3f4832f975a0b379a6137a1cddfd55ef99b884fbd263",
+ "features/meta.csv": "6f3c548f8d0ee1044472af904adbe6948f068f7d001e1496029fa1e20e90d871",
+ "features/resnet50_rgb.npy": "2fddbae9fa13c7e8cc561238228d96374582e3fce926603f2a817d11d144c1da",
+ "features/eng_tiles.csv": "9d77f00c3e17298669cd15fac42a7d0c14b5743572e2c37b6c3bee7588c4b234",
+ "/Users/gasimmammadov/Projects/cuttings-lithology-ml-v2/results/v3/sodir_casing_table.csv": "008f74a4ac2d9a3a346abb52269f608bdfeff3c447c5214dea60fd622d9c8e02",
+ "fit_S": "850607fbd9178b15ad1dd123de9adfd17e59772bdacc1b9df0f46dd8a81c34b3",
+ "fit_P": "3de1b920339b9af2a04ab5bb998b971debddef24a2a21dc049f4ccfb8bcfaa2c",
+ "n_fit_S": 2021,
+ "n_fit_P": 2928,
+ "pip_freeze": "25ef0e1c3f257f06a4c24e2c55f1f2b86ed353821825bf946125b845f17f021a",
+ "frozen_at": "2026-12-02 18:32:07"
+}

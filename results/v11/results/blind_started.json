@@ -1,0 +1,23 @@
+{
+ "time": "2026-12-02 18:32:19",
+ "pre_join": {
+  "Xn": "1522a175f29e2b6ba75b842c312d09def18b7423e0eb580d75219457160c13f6",
+  "Zn": "320a393bbd43626148f4f8d9ab214e0be9859105378cd8f84b90c60f8ef7cdc7",
+  "XnP": "0d90ed1aaa47d73910d6fb5692e13384969ad06dafd26fd90569ce9dad54638d",
+  "preds": {
+   "M1": "013bb2acd127025a25d7afbce42d2861aea6b7a23cce291efa38820a4bc92a66",
+   "M3_mean_colour": "ebfa712a412412d75d65884eb8c9de599f3302739d55fcb4110907c5891fd3c8",
+   "M4_colour_texture": "055d4d7977a65de3101630899d7c95d11b745ca07723d6f481d587bc1ad89350",
+   "M2_pixel_count": "d2e09a7d235f060771a6cfbb469b62b9adde2272560c2cc79e5701bc28eff8c6",
+   "S2_FeAl": "b9b290dcaedeae29860d7c1d6c97f57797e39d8f5708f1c0a035f5871f2b22f5",
+   "S3_CaAl": "b7e4da5b489b0c4f0d6f877b5e9f16f6955aaf23d10e5bd28206569c879c2dc1",
+   "S4_preT": "d2592389cab74f58c1bc2b5c134ac02d811aeaf276018ac5ee1ab8a6b81ba148"
+  }
+ },
+ "n_fit": {
+  "S": 2021,
+  "S2_FeAl": 2021,
+  "S3_CaAl": 2021,
+  "P": 2928
+ }
+}

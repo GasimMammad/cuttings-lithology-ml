@@ -1,0 +1,2 @@
+embedding cosine to stored, 20 old 34_8-3 photos: min 1.000000, max abs diff 0.00e+00
+engineered r1c1 1320.0: max abs diff 0.00e+00

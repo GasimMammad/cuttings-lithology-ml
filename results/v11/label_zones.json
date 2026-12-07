@@ -1,0 +1,189 @@
+{
+ "34_8-1": {
+  "gr_source": "/Volumes/T9/DISKOS_Data/161537853/34_8-1/LOGS/34_8-1_HQLD_E_RAW_2C1__927-1__34-8-1__ISF-LSS-GR-5__1.LAS",
+  "gr_curve": "GR",
+  "gr_run": "ISF-LSS-GR-5, 2733-3618 m, 8 1/2in open hole below 9 5/8in shoe 2379 m",
+  "zones": [
+   {
+    "range": [
+     2769,
+     2801
+    ],
+    "name": "r5_tarbert",
+    "sand": [
+     2866,
+     2882,
+     "Etive Fm sand interior (run 5)"
+    ],
+    "shale": [
+     2990,
+     3028,
+     "Drake Fm claystone (run 5)"
+    ],
+    "anchor_gr_api": {
+     "sand": 54.2,
+     "shale": 105.2
+    }
+   },
+   {
+    "range": [
+     2853,
+     2898
+    ],
+    "name": "r5_etive",
+    "sand": [
+     2866,
+     2882,
+     "Etive Fm sand interior (run 5)"
+    ],
+    "shale": [
+     2990,
+     3028,
+     "Drake Fm claystone (run 5)"
+    ],
+    "anchor_gr_api": {
+     "sand": 54.2,
+     "shale": 105.2
+    }
+   },
+   {
+    "range": [
+     2983,
+     3322
+    ],
+    "name": "r5_dunlin",
+    "sand": [
+     2866,
+     2882,
+     "Etive Fm sand interior (run 5)"
+    ],
+    "shale": [
+     2990,
+     3028,
+     "Drake Fm claystone (run 5)"
+    ],
+    "anchor_gr_api": {
+     "sand": 54.2,
+     "shale": 105.2
+    }
+   },
+   {
+    "range": [
+     3326,
+     3415
+    ],
+    "name": "r5_statfjord",
+    "sand": [
+     2866,
+     2882,
+     "Etive Fm sand interior (run 5)"
+    ],
+    "shale": [
+     2990,
+     3028,
+     "Drake Fm claystone (run 5)"
+    ],
+    "anchor_gr_api": {
+     "sand": 54.2,
+     "shale": 105.2
+    }
+   }
+  ],
+  "tertiary_zones": "none: no clean sand in any open-hole Tertiary run (run1 437-928 Nordland 61-77 API; run2 903-1752 P5 65 API, Utsira 87-98; run3 1754-2379 P5 54 API only in Balder)",
+  "tops_m_MD_RKB": {
+   "Nordland Gp": 349,
+   "Utsira Fm": 1090,
+   "Hordaland Gp": 1136,
+   "Rogaland Gp": 1826,
+   "Balder Fm": 1826,
+   "Sele Fm": null,
+   "Lista Fm": 1874,
+   "Shetland Gp": 2006,
+   "Base Cretaceous (top Viking/Draupne)": 2764,
+   "Tarbert Fm": 2767,
+   "Ness Fm": 2803,
+   "Etive Fm": 2851,
+   "Rannoch Fm": 2900,
+   "Dunlin Gp/Drake Fm": 2981,
+   "Statfjord Gp": 3324,
+   "Hegre Gp": 3417
+  },
+  "tops_note": "Sodir FactPages lithostratigraphy (854); Sele not separated (completion report: 'Lista/Sele' 1874-2006). Completion report Utsira 1091, Cromer Knoll base 2763.",
+  "shoes_m_MD": {
+   "30in": 437.0,
+   "20in": 903.0,
+   "13 3/8in": 1754.0,
+   "9 5/8in": 2379.0,
+   "7in liner": 3610.0
+  }
+ },
+ "34_8-4_S": {
+  "gr_source": "/Volumes/T9/DISKOS_Data/161537853/34_8-4_S/LOGS/34_8-4_S_HQLD_X_2C1__16-1__34-8-4_S__DIL-LSS-GR__COMPOSITED__1.LAS",
+  "gr_curve": "GR",
+  "gr_run": "composite = run DIL-LSS-GR-1_2 (1134-2162 m) at 100% of samples 1150-2030 m; 17 1/2in hole below 18 5/8in shoe 1146 m",
+  "zones": [
+   {
+    "range": [
+     1155,
+     1815
+    ],
+    "name": "r1_2_hordaland",
+    "sand": [
+     1522,
+     1550,
+     "Hordaland Gp Oligocene/Eocene sandstone (operator unit 1488-1635; 'entirely sands' 1488-1552)"
+    ],
+    "shale": [
+     1320,
+     1435,
+     "Hordaland Gp claystone"
+    ],
+    "anchor_gr_api": {
+     "sand": 52.2,
+     "shale": 69.4
+    }
+   },
+   {
+    "range": [
+     1863,
+     2027
+    ],
+    "name": "r1_2_sele_lista",
+    "sand": [
+     1522,
+     1550,
+     "Hordaland Gp Oligocene/Eocene sandstone (operator unit 1488-1635; 'entirely sands' 1488-1552)"
+    ],
+    "shale": [
+     1320,
+     1435,
+     "Hordaland Gp claystone"
+    ],
+    "anchor_gr_api": {
+     "sand": 52.2,
+     "shale": 69.4
+    }
+   }
+  ],
+  "tops_m_MD_RKB": {
+   "Nordland Gp": 332,
+   "Utsira Fm": 1071,
+   "Hordaland Gp": 1108,
+   "Oligocene/Eocene sandstone (operator)": 1488,
+   "Rogaland Gp": 1819,
+   "Balder Fm": 1819,
+   "Sele Fm": 1862,
+   "Lista Fm": 1875,
+   "Shetland Gp": 2030,
+   "Base Cretaceous (top Viking/Draupne)": 2902
+  },
+  "tops_note": "Sodir FactPages lithostratigraphy (1683); completion report gives Sele 1861.5, Lista 1874.5, sandstone unit 1488-1635 (not in FactPages).",
+  "shoes_m_MD": {
+   "30in": 417.0,
+   "18 5/8in": 1146.0,
+   "13 3/8in": 2161.0,
+   "9 5/8in": 3662.0,
+   "open hole TD": 4150.0
+  }
+ }
+}

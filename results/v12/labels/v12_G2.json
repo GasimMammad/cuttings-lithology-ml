@@ -1,0 +1,186 @@
+{
+ "D": {
+  "n_tiles_common": 42,
+  "first": {
+   "n_bag_intervals": 110,
+   "pooled_spearman": 0.9978313941293997,
+   "share_diff_gt20": 0.0,
+   "mean_signed_diff": 0.06060606060606065,
+   "mean_abs_diff": 0.12121212121212117,
+   "presence_A20_then_B10": 1.0,
+   "presence_B20_then_A10": 1.0,
+   "informative": {
+    "n": 107,
+    "mean_abs_diff": 0.12461059190031148,
+    "spearman": 0.9976397359103822
+   },
+   "per_well": {
+    "34_8-1": {
+     "n": 36,
+     "spearman": 0.9857903832226482,
+     "mean_abs_diff": 0.37037037037037024,
+     "bias_A_minus_B": 0.1851851851851853,
+     "ok": true
+    },
+    "34_8-4_S": {
+     "n": 74,
+     "spearman": 0.9999999999999998,
+     "mean_abs_diff": 0.0,
+     "bias_A_minus_B": 0.0,
+     "ok": true
+    }
+   },
+   "gates_pooled": {
+    "pooled_spearman>=0.80": true,
+    "share_diff_gt20<=0.15": true,
+    "|mean_signed_diff|<=5": true,
+    "presence_both_ways>=0.80": true,
+    "informative_n>=30": true,
+    "informative_mad<=10": true,
+    "informative_spearman>=0.60": true
+   },
+   "pooled_pass": true,
+   "pooled_pass_without_informative_spearman": true
+  },
+  "wells_failing_per_well_gate": [],
+  "final": {
+   "n_bag_intervals": 110,
+   "pooled_spearman": 0.9978313941293997,
+   "share_diff_gt20": 0.0,
+   "mean_signed_diff": 0.06060606060606065,
+   "mean_abs_diff": 0.12121212121212117,
+   "presence_A20_then_B10": 1.0,
+   "presence_B20_then_A10": 1.0,
+   "informative": {
+    "n": 107,
+    "mean_abs_diff": 0.12461059190031148,
+    "spearman": 0.9976397359103822
+   },
+   "per_well": {
+    "34_8-1": {
+     "n": 36,
+     "spearman": 0.9857903832226482,
+     "mean_abs_diff": 0.37037037037037024,
+     "bias_A_minus_B": 0.1851851851851853,
+     "ok": true
+    },
+    "34_8-4_S": {
+     "n": 74,
+     "spearman": 0.9999999999999998,
+     "mean_abs_diff": 0.0,
+     "bias_A_minus_B": 0.0,
+     "ok": true
+    }
+   },
+   "gates_pooled": {
+    "pooled_spearman>=0.80": true,
+    "share_diff_gt20<=0.15": true,
+    "|mean_signed_diff|<=5": true,
+    "presence_both_ways>=0.80": true,
+    "informative_n>=30": true,
+    "informative_mad<=10": true,
+    "informative_spearman>=0.60": true
+   },
+   "pooled_pass": true,
+   "pooled_pass_without_informative_spearman": true
+  },
+  "wells_pass": [
+   "34_8-1",
+   "34_8-4_S"
+  ],
+  "informative_n_first": 107,
+  "topup_needed": false
+ },
+ "T": {
+  "n_tiles_common": 42,
+  "first": {
+   "n_bag_intervals": 133,
+   "pooled_spearman": 0.9996737581557296,
+   "share_diff_gt20": 0.0,
+   "mean_signed_diff": 0.07518796992481203,
+   "mean_abs_diff": 0.07518796992481203,
+   "presence_A20_then_B10": 1.0,
+   "presence_B20_then_A10": 1.0,
+   "informative": {
+    "n": 49,
+    "mean_abs_diff": 0.20408163265306123,
+    "spearman": 0.9945654978419024
+   },
+   "per_well": {
+    "34_8-1": {
+     "n": 66,
+     "spearman": 0.9980545362567733,
+     "mean_abs_diff": 0.15151515151515152,
+     "bias_A_minus_B": 0.15151515151515152,
+     "ok": true
+    },
+    "34_8-4_S": {
+     "n": 67,
+     "spearman": 1.0,
+     "mean_abs_diff": 0.0,
+     "bias_A_minus_B": 0.0,
+     "ok": true
+    }
+   },
+   "gates_pooled": {
+    "pooled_spearman>=0.80": true,
+    "share_diff_gt20<=0.15": true,
+    "|mean_signed_diff|<=5": true,
+    "presence_both_ways>=0.80": true,
+    "informative_n>=30": true,
+    "informative_mad<=10": true,
+    "informative_spearman>=0.60": true
+   },
+   "pooled_pass": true,
+   "pooled_pass_without_informative_spearman": true
+  },
+  "wells_failing_per_well_gate": [],
+  "final": {
+   "n_bag_intervals": 133,
+   "pooled_spearman": 0.9996737581557296,
+   "share_diff_gt20": 0.0,
+   "mean_signed_diff": 0.07518796992481203,
+   "mean_abs_diff": 0.07518796992481203,
+   "presence_A20_then_B10": 1.0,
+   "presence_B20_then_A10": 1.0,
+   "informative": {
+    "n": 49,
+    "mean_abs_diff": 0.20408163265306123,
+    "spearman": 0.9945654978419024
+   },
+   "per_well": {
+    "34_8-1": {
+     "n": 66,
+     "spearman": 0.9980545362567733,
+     "mean_abs_diff": 0.15151515151515152,
+     "bias_A_minus_B": 0.15151515151515152,
+     "ok": true
+    },
+    "34_8-4_S": {
+     "n": 67,
+     "spearman": 1.0,
+     "mean_abs_diff": 0.0,
+     "bias_A_minus_B": 0.0,
+     "ok": true
+    }
+   },
+   "gates_pooled": {
+    "pooled_spearman>=0.80": true,
+    "share_diff_gt20<=0.15": true,
+    "|mean_signed_diff|<=5": true,
+    "presence_both_ways>=0.80": true,
+    "informative_n>=30": true,
+    "informative_mad<=10": true,
+    "informative_spearman>=0.60": true
+   },
+   "pooled_pass": true,
+   "pooled_pass_without_informative_spearman": true
+  },
+  "wells_pass": [
+   "34_8-1",
+   "34_8-4_S"
+  ],
+  "informative_n_first": 49,
+  "topup_needed": false
+ }
+}

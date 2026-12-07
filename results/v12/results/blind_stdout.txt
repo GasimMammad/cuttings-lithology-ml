@@ -1,0 +1,206 @@
+/Users/gasimmammadov/sinkite_ml_work_v2/v11/score_v11.py:44: RuntimeWarning: divide by zero encountered in log10
+  L = {e: np.log10(x[e].values.astype(float) + (0 if e in ("SI", "AL", "BA", "CA") else 1.0)) for e in M.ELEM}
+/Users/gasimmammadov/Projects/cuttings-lithology-ml/.venv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1213: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+/Users/gasimmammadov/sinkite_ml_work_v2/v12/score_v12.py:666: RuntimeWarning: All-NaN slice encountered
+  rows.append((i, np.nanmedian(pd.to_numeric(z.porosity, errors="coerce")), np.nanmedian(pd.to_numeric(z.permeability, errors="coerce"))))
+/Users/gasimmammadov/sinkite_ml_work_v2/v12/score_v12.py:666: RuntimeWarning: All-NaN slice encountered
+  rows.append((i, np.nanmedian(pd.to_numeric(z.porosity, errors="coerce")), np.nanmedian(pd.to_numeric(z.permeability, errors="coerce"))))
+{
+ "P1": {
+  "p": 0.00028728521116106403,
+  "verdict": "PASS",
+  "replicated_each": true,
+  "wells_tested": [
+   "34_8-1",
+   "34_8-4_S"
+  ],
+  "right_sign_all": true,
+  "per_well": {
+   "34_8-1": {
+    "n": 223,
+    "n_kept": 221,
+    "testable": true,
+    "rho_kept": 0.4356934815904679,
+    "circ_p": 0.004975124378109453,
+    "rho_per_well_67": 0.43484851558632354,
+    "G3_rho": 0.489579320297657,
+    "G3_p": 0.004975124378109453,
+    "partial_rho_given_SiAl": 0.14642031148111384,
+    "no_added_skill": 0.34424745174123267,
+    "lag_profile_gaps_only_no_shoe_split": [
+     {
+      "-3": 0.01175819500566442,
+      "-2": 0.15177434090656727,
+      "-1": 0.2764339623105585,
+      "0": 0.43484851558632354,
+      "1": 0.36621035783378,
+      "2": 0.2503951354936157,
+      "3": 0.17741257436983784
+     },
+     {
+      "-3": 0.16185927576563988,
+      "-2": 0.3160967880551458,
+      "-1": 0.5795841826924643,
+      "0": 1.0,
+      "1": 0.5795841826924643,
+      "2": 0.31609678805514585,
+      "3": 0.16185927576563988
+     }
+    ]
+   },
+   "34_8-4_S": {
+    "n": 324,
+    "n_kept": 271,
+    "testable": true,
+    "rho_kept": 0.4001186736011043,
+    "circ_p": 0.004975124378109453,
+    "rho_per_well_67": 0.3806879196640918,
+    "G3_rho": 0.2494776162276703,
+    "G3_p": 0.004975124378109453,
+    "partial_rho_given_SiAl": 0.3055702914501564,
+    "no_added_skill": 0.12474105968002551,
+    "lag_profile_gaps_only_no_shoe_split": [
+     {
+      "-3": 0.06704157357755408,
+      "-2": 0.19819450943864045,
+      "-1": 0.23413967116801634,
+      "0": 0.3806879196640918,
+      "1": 0.25463350710823446,
+      "2": 0.18387560151186452,
+      "3": 0.09668380101681494
+     },
+     {
+      "-3": 0.15468976573713458,
+      "-2": 0.3207834901263294,
+      "-1": 0.48328492896173647,
+      "0": 0.9999999999999999,
+      "1": 0.48328492896173647,
+      "2": 0.3207834901263294,
+      "3": 0.15468976573713458
+     }
+    ]
+   }
+  },
+  "eligible": [
+   "34_8-1",
+   "34_8-4_S"
+  ],
+  "reading": "the frozen model followed the wellsite sand fraction in two wells it never saw"
+ },
+ "S1": {
+  "second_check_pass": false,
+  "per_well": {
+   "34_8-1": {
+    "testable": false,
+    "n": {}
+   },
+   "34_8-4_S": {
+    "testable": true,
+    "n_sand": 68,
+    "n_mud": 30,
+    "auc": 0.6990196078431372,
+    "circ_p": 0.014925373134328358,
+    "n_null": 200,
+    "auc_measured_SiAl": 0.7823529411764706,
+    "auc_relative_depth": 0.5004901960784314,
+    "positive_control_fail": false,
+    "leave_one_run_out": {
+     "1.0": 0.721025641025641,
+     "10.0": 0.692992213570634,
+     "11.0": 0.706631299734748,
+     "12.0": 0.6897849462365592,
+     "13.0": 0.7041666666666667,
+     "14.0": 0.6976190476190476,
+     "15.0": 0.7141203703703703,
+     "16.0": 0.7072330654420207,
+     "17.0": 0.6774193548387096,
+     "2.0": 0.6896551724137931,
+     "3.0": 0.6796002351557907,
+     "4.0": 0.6970822281167108,
+     "5.0": 0.6775599128540305,
+     "6.0": 0.7025669642857143,
+     "7.0": 0.7138590203106332,
+     "8.0": 0.7214439655172413,
+     "9.0": 0.684640522875817
+    },
+    "physical": {
+     "weight_ratio_median": 1.25,
+     "weight_ratio_by_class": {
+      "sand": 1.3333333333333333,
+      "mud": 1.1111111111111112
+     },
+     "interval_m_median": 3.0,
+     "share_straddling_run_boundary": 0.05102040816326531
+    },
+    "sensitivities": {
+     "weight_ratio>=0.5": 0.699290060851927,
+     "without_first_bag_of_run": 0.7123076923076923,
+     "labels_shifted_-1_bag": 0.5901960784313726,
+     "labels_shifted_+1_bag": 0.7450980392156863
+    }
+   }
+  },
+  "p": 1.0,
+  "verdict": "DESCRIPTIVE (second core reading < 0.90)",
+  "wells_tested": [
+   "34_8-4_S"
+  ],
+  "right_sign_all": true,
+  "holm_p": 1.0,
+  "verdict_holm": "FAIL"
+ },
+ "S2": {
+  "p": 0.0005402570548035051,
+  "verdict": "PASS",
+  "replicated_each": true,
+  "wells_tested": [
+   "34_8-1",
+   "34_8-4_S"
+  ],
+  "right_sign_all": true,
+  "per_well": {
+   "34_8-1": {
+    "n": 173,
+    "n_kept": 173,
+    "testable": true,
+    "rho_kept": 0.23528693048753638,
+    "circ_p": 0.004975124378109453,
+    "rho_per_well_67": 0.23528693048753638
+   },
+   "34_8-4_S": {
+    "n": 114,
+    "n_kept": 114,
+    "testable": true,
+    "rho_kept": 0.24770580935088404,
+    "circ_p": 0.009950248756218905,
+    "rho_per_well_67": 0.24770580935088404
+   }
+  },
+  "eligible": [
+   "34_8-1",
+   "34_8-4_S"
+  ],
+  "G3": {
+   "34_8-1": {
+    "n": 173,
+    "n_kept": 173,
+    "testable": true,
+    "rho_kept": 0.20999590109822452,
+    "circ_p": 0.004975124378109453,
+    "rho_per_well_67": 0.20999590109822452
+   },
+   "34_8-4_S": {
+    "n": 114,
+    "n_kept": 114,
+    "testable": true,
+    "rho_kept": 0.369899349540499,
+    "circ_p": 0.004975124378109453,
+    "rho_per_well_67": 0.369899349540499
+   }
+  },
+  "holm_p": 0.0010805141096070102,
+  "verdict_holm": "PASS"
+ },
+ "errors": {}
+}

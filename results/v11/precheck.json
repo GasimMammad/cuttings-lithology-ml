@@ -1,0 +1,28 @@
+{
+ "34_8-1": {
+  "mnemonics_needed_present": {
+   "SI": true,
+   "AL": true,
+   "FE": true,
+   "CA": true,
+   "BA": true,
+   "CL": true
+  },
+  "depth_unit": "m",
+  "n_depths": 666,
+  "matched_tertiary_sel": 177
+ },
+ "34_8-4_S": {
+  "mnemonics_needed_present": {
+   "SI": true,
+   "AL": true,
+   "FE": true,
+   "CA": true,
+   "BA": true,
+   "CL": true
+  },
+  "depth_unit": "m",
+  "n_depths": 789,
+  "matched_tertiary_sel": 116
+ }
+}

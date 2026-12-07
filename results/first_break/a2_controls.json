@@ -1,0 +1,127 @@
+{
+ "n": 2021,
+ "lowo": {
+  "filtered": {
+   "n_wells": 11,
+   "median_rho": 0.32046401080877074,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95_median": [
+    0.18010266634554126,
+    0.49302015078526557
+   ]
+  },
+  "unfiltered_median": 0.8365554319992654
+ },
+ "random10_seed0": {
+  "filtered": {
+   "n_wells": 11,
+   "median_rho": 0.33389038090258144,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95_median": [
+    0.1793946953259599,
+    0.5085344940900036
+   ]
+  },
+  "unfiltered_median": 0.8323623169213084
+ },
+ "random10_seed1": {
+  "filtered": {
+   "n_wells": 11,
+   "median_rho": 0.31265193445518336,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95_median": [
+    0.19485166135944879,
+    0.5106570045781644
+   ]
+  },
+  "unfiltered_median": 0.8339093981136722
+ },
+ "random10_seed2": {
+  "filtered": {
+   "n_wells": 11,
+   "median_rho": 0.33073302330982524,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95_median": [
+    0.19325098967349957,
+    0.5075197967753884
+   ]
+  },
+  "unfiltered_median": 0.8373983739837398
+ },
+ "two_areas": {
+  "filtered": {
+   "n_wells": 11,
+   "median_rho": 0.3596586219345714,
+   "n_pos": 10,
+   "wilcoxon_p": 0.00146484375,
+   "boot95_median": [
+    0.21696360677811907,
+    0.4528931217637824
+   ]
+  },
+  "unfiltered_median": 0.6861707258258983
+ },
+ "no_within_well_scaling": {
+  "filtered": {
+   "n_wells": 11,
+   "median_rho": 0.2843744718934279,
+   "n_pos": 11,
+   "wilcoxon_p": 0.00048828125,
+   "boot95_median": [
+    0.14721581497339703,
+    0.449684012747535
+   ]
+  },
+  "unfiltered_median": 0.7839522546419099
+ },
+ "depth_only_deg1": {
+  "filtered": {
+   "n_wells": 11,
+   "median_rho": 0.039256989973531095,
+   "n_pos": 8,
+   "wilcoxon_p": 0.07373046875,
+   "boot95_median": [
+    -0.023396358264359225,
+    0.06919124639807964
+   ]
+  },
+  "unfiltered_median": 0.5584068338079032
+ },
+ "depth_only_deg3": {
+  "filtered": {
+   "n_wells": 11,
+   "median_rho": 0.05897090547763687,
+   "n_pos": 9,
+   "wilcoxon_p": 0.0615234375,
+   "boot95_median": [
+    0.0056239602525914685,
+    0.07232702321248449
+   ]
+  },
+  "unfiltered_median": 0.5708104729495104
+ },
+ "lower_half_scaled_by_full": {
+  "n_wells": 11,
+  "median_rho": 0.19471804030099607,
+  "n_pos": 8,
+  "wilcoxon_p": 0.01611328125,
+  "boot95_median": [
+   -0.022389476012764937,
+   0.42504705625314787
+  ]
+ },
+ "lower_half_scaled_by_upper_half": {
+  "n_wells": 11,
+  "median_rho": 0.15253673473886825,
+  "n_pos": 9,
+  "wilcoxon_p": 0.01220703125,
+  "boot95_median": [
+   0.0329555169370578,
+   0.40935375260569773
+  ]
+ }
+}

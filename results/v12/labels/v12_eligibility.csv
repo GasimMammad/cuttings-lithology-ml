@@ -1,0 +1,5 @@
+well,n_bags,n_informative,n_clusters,n_bins30,span_m,mean_Y,eligible_by_the_letter,eligible,n_clusters_c4,eligible_c4_letter,set,G2_pass_well,eligible_final
+34_8-1,223,105,5,20,627.0,0.3602092675635276,True,True,5,True,D,True,True
+34_8-4_S,324,211,7,35,1248.0,0.6152006172839506,True,True,7,True,D,True,True
+34_8-1,173,36,10,23,1090.0,0.12369942196531793,True,True,10,True,T,True,True
+34_8-4_S,114,19,4,10,820.0,0.04078947368421053,True,True,4,True,T,True,True

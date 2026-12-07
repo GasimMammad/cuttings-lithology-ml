@@ -1,0 +1,117 @@
+{
+ "cores_dropped_top_check": [
+  [
+   "34_8-1",
+   1
+  ],
+  [
+   "34_8-1",
+   2
+  ],
+  [
+   "34_8-1",
+   3
+  ],
+  [
+   "34_8-1",
+   4
+  ],
+  [
+   "34_8-1",
+   5
+  ],
+  [
+   "34_8-1",
+   6
+  ],
+  [
+   "34_8-1",
+   7
+  ],
+  [
+   "34_8-1",
+   8
+  ],
+  [
+   "34_8-1",
+   9
+  ],
+  [
+   "34_8-1",
+   10
+  ],
+  [
+   "34_8-1",
+   11
+  ],
+  [
+   "34_8-1",
+   12
+  ],
+  [
+   "34_8-1",
+   13
+  ]
+ ],
+ "wells_with_core_truth": [
+  "34_8-4_S"
+ ],
+ "second_check": {
+  "34_8-1": {
+   "core": 11,
+   "n_points": 0,
+   "agreement": null,
+   "confusion": {
+    "none": {
+     "none": 41
+    }
+   }
+  },
+  "34_8-4_S": {
+   "core": 15,
+   "n_points": 53,
+   "agreement": 0.6415094339622641,
+   "confusion": {
+    "mudstone": {
+     "mudstone": 15,
+     "other": 0,
+     "sandstone": 4
+    },
+    "other": {
+     "mudstone": 6,
+     "other": 0,
+     "sandstone": 4
+    },
+    "sandstone": {
+     "mudstone": 2,
+     "other": 3,
+     "sandstone": 19
+    }
+   }
+  },
+  "wells_with_core_truth": [
+   "34_8-4_S"
+  ],
+  "pass": false
+ },
+ "second_check_pass": false,
+ "34_8-1": {
+  "n": {},
+  "runs": {
+   "sandstone": 0,
+   "mudstone": 0
+  },
+  "eligible": false
+ },
+ "34_8-4_S": {
+  "n": {
+   "sandstone": 68,
+   "mudstone": 30
+  },
+  "runs": {
+   "sandstone": 15,
+   "mudstone": 14
+  },
+  "eligible": true
+ }
+}

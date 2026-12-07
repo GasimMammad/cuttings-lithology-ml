@@ -69,3 +69,28 @@ then code, then a single run, then the write-up.
 - Repository reorganised into `scripts/`, `docs/` and `results/` (a2dfebc,
   c3279dd); a check that every script compiles and every link resolves
   added (8fc6e07).
+
+## 2026-12-02: v11, two new wells
+
+- Models fitted on the eleven old wells were frozen and hashed, and then
+  scored once in 34/8-1 and 34/8-4 S against measured Si/Al
+  (`results/v11/PLAN_HASH.txt`). Tertiary: +0.44 and +0.41; mean colour
+  failed (0.05, 0.00).
+
+## 2026-12-06: v12, mud-log sand and cores in the same wells
+
+- Mud-log percentages were transcribed by two AI readers on new tiles; the
+  scoring plan and code were frozen at 23:28:42, before any label met a
+  prediction, and run once. Below the Cretaceous: +0.44 and +0.40. The
+  model was chosen after its Si/Al fit in these wells was seen, so the test
+  is label-blinded, not selection-blinded. Cores: descriptive only.
+
+## 2026-12-07: code for the journal manuscript
+
+- v11 and v12 code, plans, hash records and derived tables added, with
+  `scripts/verify_frozen.py` to check the copies against the records.
+- Analyses behind the manuscript added in `scripts/first_break/` and
+  `results/first_break/`: the sand audit, grouped hold-outs, the run without
+  within-well scaling (0.28, 11 of 11 wells) and the figure code. The
+  manuscript itself is not in the repository.
+

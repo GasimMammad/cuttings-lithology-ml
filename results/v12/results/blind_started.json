@@ -1,0 +1,41 @@
+{
+ "time": "2026-12-06 23:28:51",
+ "plan_hash": {
+  "V12_PLAN.md": "7b19ff8c401282efdd50ec86f949a82fc23b3b7f7a5c5931cdd81f739d57a05d",
+  "score_v12.py": "d3c61e2db1bdf9d7b3494ac2ebcaa34ec2c1bb4b2b23bc781d51ae60e338a34e",
+  "readers/manifest.csv": "37e1a3183ffd28c070bb2a096962b442857e40252ae03f87cc34e45374586600",
+  "readers/reader_rules_v12_sheets.md": "bc115e1dadcf5f2e5d343f15e0792b95278616f23883dbf024a13f86524c7cb4",
+  "mudlog/ENCLOSURE_TABLE.md": "83f4102b6e7f5f90775833c8acd2ef7785fc432717a6cc4ec5f4b458b05462e9",
+  "labels/v12_bags.csv": "0742c4cb8b9dc8c4186c96da6b898d8bf97d6f4a6d77a7c5d84dc6ef6585cada",
+  "labels/v12_bag_labels_JA.csv": "f80ceee0dd2cbef44793ea1631bf70458e00bdd5bacc58b7c10c028c3b100f2d",
+  "labels/v12_bag_labels_JB.csv": "d870a3b34a28327962e8010089d5254ba8a9a45cd00b2a772a015788a174823b",
+  "labels/v12_G2.json": "86735783fffc6d2523dc5055917aee523170382d0236d535570633de9b2e575f",
+  "labels/v12_eligibility.csv": "2aebb73f462150a3f03bdfcff9f3226ee69edc2ed9a1fb5162d200f39cee2d6a",
+  "labels/v12_core_labels.csv": "5eb5c2721d8059d3ad108b05b95781fe321cb68a3bbf6e9f79fc058c3505954f",
+  "labels/v12_S1_eligibility.json": "15f041d166a3ae85ce0135ec9e40b283e22c1bf7978d07c54a236ec60cc3da65",
+  "core/core_lith.csv": "a58240e72bad03413abe56baab555bede1b13b658eab0c9016fd175f07501978",
+  "core/core_top_check.csv": "a79c842337cd6adcd035bc05fc7ae2200cb1db10e82bc406389c3f63805940d7",
+  "core/second_check.json": "a0b85aa6b8e826992f8f019ce3d6987f4a89bea6cf71d4d6c36bbef7f0d26de9",
+  "data/bags13.csv": "2cec9795b35c11b99c2e1964b5bd6b754d677f2059eabea75dc8e8f9dc0d51f2",
+  "/Users/gasimmammadov/sinkite_ml_work_v2/v11/results/blind_predictions.csv": "6a95a8edf28a6f04eb5e8f0b4b1cab8ca338ca0212b5f9db9a2618b342758bd8",
+  "labels/labels_new.csv": "9f9cde885d2bbc50a8409c09703da104eaf4e4eef2cabe11db11f0e8585ba984",
+  "/Users/gasimmammadov/Projects/cuttings-lithology-ml-v2/results/v4/sodir_core_table.csv": "c3e8af9453264906f30357133b1dab87dc886fd08303976531cebcd8c4e7184a",
+  "/Users/gasimmammadov/Projects/cuttings-lithology-ml-v2/results/v3/sodir_casing_table.csv": "008f74a4ac2d9a3a346abb52269f608bdfeff3c447c5214dea60fd622d9c8e02",
+  "core/core_plugs.csv": "817b1aa0f990e819ebe786bd7cc89cfefcd6fd7269995f8a6619d018a80ab06f",
+  "core_second_check.py": "f20e0b8c95b1e9d0522a441ba2185fd649aa7a27b0d743aea75b2a7a5f9127ae",
+  "core/second_reading.csv": "d16d88d1489b20da4ab9a94ad2bf01138aaa6bf630abc13f5df03cfb6b52e12f",
+  "/Users/gasimmammadov/sinkite_ml_work_v2/v11/results/blind_started.json": "0e9e06175cae53d67e3058b03f1003bfc5fb17c5bec2b7e73132272b9aea3cbf",
+  "/Users/gasimmammadov/sinkite_ml_work_v2/v11/label_zones.json": "0bc2a1bbee848420a67c3f4832f975a0b379a6137a1cddfd55ef99b884fbd263",
+  "readers/READING_LOG.md": "f6de142c6643333aec30a479b11c27c32b0ec81c2cad84c1affff81903ed6bac",
+  "pip_freeze": "25ef0e1c3f257f06a4c24e2c55f1f2b86ed353821825bf946125b845f17f021a",
+  "time": "2026-12-06 23:28:42"
+ },
+ "preds": {
+  "S4_preT": "d2592389cab74f58c1bc2b5c134ac02d811aeaf276018ac5ee1ab8a6b81ba148",
+  "M1": "013bb2acd127025a25d7afbce42d2861aea6b7a23cce291efa38820a4bc92a66"
+ },
+ "R-E_preT": "b9931be80f2a355813cc1d175b5af1b5b0ca2703a064403d43906b9eb54f63f0",
+ "E2": "53e1d1856f7bc81032dd7513742c8f3c03a305bd01eb5dc22cdcf43dd4fef49e",
+ "sign_relative_depth_hp": -1.0,
+ "sign_relative_depth_raw": 1.0
+}

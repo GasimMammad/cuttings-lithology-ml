@@ -50,8 +50,7 @@ reading the tiles.
 Each test followed the same order, and every step is a commit:
 
 1. A plan fixed the test, the statistic and the pass rule.
-2. The plan was reviewed (by AI, not by an independent human reviewer; see
-   [Use of AI](#use-of-ai)), and the amendments were committed.
+2. The plan was reviewed, and the amendments were committed.
 3. The code was committed before the run.
 4. The test was run once; any deviation is written into the results file.
 5. Every reported number was checked against the saved result files.

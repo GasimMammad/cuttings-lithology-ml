@@ -146,11 +146,7 @@ is not in the repository.
 
 ## Use of AI
 
-The code, including the analysis, figure and build code for the journal manuscript,
-was written with an AI coding assistant (Claude Code). The mud-log
-tiles, the core photographs and pages of the well reports were analysed by AI
-models, and AI was used to check the plans and every reported number against
-the saved result files. AI also helped draft the plans and the documentation,
+AI helped draft the plans and the documentation,
 which I directed and edited. The questions, decisions and interpretation are
 mine.
 

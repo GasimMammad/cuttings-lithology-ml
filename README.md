@@ -37,13 +37,7 @@ cuttings moves along the hole, weakly but in all eleven wells.*
 round, so no result from them is a fresh hold-out; the two new wells of v11
 and v12 are. A bag mixes 3 to 10 m of hole and
 includes cavings. The photographs also see drilling mud (they predict
-barium). The mud-log labels were read by AI models (see
-[Use of AI](#use-of-ai)), with no human key: two readers repeating each
-other shows that the reading repeats, not that it is right. A blinded check
-of 27 tiles by a person is prepared in `results/v12/human_check/` but has not
-been read yet. Anyone doing that check should read its plan first and must not
-open `results/v12/readers/`, `labels/`, `results/` or `posthoc/` before
-reading the tiles.
+barium).
 
 ## How the tests were run
 

@@ -5,8 +5,8 @@
 Code and results for the drill-cuttings part of the MSc dissertation
 *Looking for Sinkites* (Gasim Mammadov, The University of Manchester,
 2026), and for the tests run after it was submitted, including a blind test
-in two wells added after the models were frozen (v11, v12) and the analyses
-behind a journal manuscript in preparation (the manuscript itself is not here).
+in two wells added after the models were frozen (v11, v12) and further checks
+(sand audit, grouped hold-outs, scaling).
 
 Eleven released Norwegian North Sea wells: 5,038 photographed cuttings
 bags, handheld XRF on the same bags, wireline logs, mud logs and well
@@ -69,7 +69,7 @@ Plans, results and notes are indexed in [docs/](docs/README.md).
 │   ├── 01_ … 24_              dissertation (v1)
 │   ├── 25_ … 72_              follow-up (v2 to v10)
 │   ├── v11/, v12/             blind test in two new wells (frozen copies)
-│   ├── first_break/           analyses, figure code and build tools for the journal manuscript
+│   ├── first_break/           further checks and figure code
 │   └── verify_frozen.py       checks the frozen copies against their SHA-256 records
 ├── results/                   tables and figures quoted in the results files
 │   ├── v2/ … v12/
@@ -120,7 +120,7 @@ Scripts write to `WORK_DIR`; the files that the results quote are copied to
 | v10, stratigraphic tops and step response | `70` to `72` | `results/v10/` |
 | v11, frozen models in two new wells, against XRF | `v11/` | `results/v11/` |
 | v12, the same wells against mud-log sand and cores | `v12/` | `results/v12/` |
-| Checks for the journal manuscript (sand audit, grouped hold-outs, scaling) | `first_break/analysis/` | `results/first_break/` |
+| Further checks (sand audit, grouped hold-outs, scaling) | `first_break/analysis/` | `results/first_break/` |
 
 Two steps cannot be rerun from code alone: the readings of the mud-log
 tiles (see [Use of AI](#use-of-ai)), saved in `results/v7/step3/readers/`,
@@ -131,11 +131,8 @@ in `scripts/ocr.swift`.
 The v11 and v12 scripts are the frozen copies as run. They were run from a
 working folder outside the repository, so the paths inside them point there
 (inputs under `WORK_DIR`), and they are kept unchanged so that their hashes
-still match. The manuscript figure scripts in `scripts/first_break/figures/`
-read the photographs from the data drive. The tools that build the Word files
-and the layout proof are in `scripts/first_break/build/`
-([how they work](scripts/first_break/build/README.md)); the manuscript they read
-is not in the repository.
+still match. The figure scripts in `scripts/first_break/figures/` read the
+photographs from the data drive.
 
 ## Use of AI
 

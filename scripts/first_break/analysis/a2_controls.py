@@ -1,4 +1,4 @@
-"""Exploratory controls for the First Break paper (run 1 Dec 2026, after all v7-v10 results were known).
+"""Exploratory controls (run 1 Dec 2026, after all v7-v10 results were known).
 Uses the functions of the project's script 52 unchanged; reads saved features; writes a2_controls.json here only.
 1 reproduce the main result; 2 random 10-fold split of bags; 3 two areas held out in turn; 4 no within-well scaling;
 5 depth only, unfiltered; 6 test-well scaling taken from its upper half only, scored on the lower half."""

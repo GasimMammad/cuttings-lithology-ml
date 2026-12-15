@@ -85,15 +85,10 @@ then code, then a single run, then the write-up.
   model was chosen after its Si/Al fit in these wells was seen, so the test
   is label-blinded, not selection-blinded. Cores: descriptive only.
 
-## 2026-12-07: code for the journal manuscript
+## 2026-12-07: blind-test code and further checks
 
 - v11 and v12 code, plans, hash records and derived tables added, with
   `scripts/verify_frozen.py` to check the copies against the records.
-- Analyses behind the manuscript added in `scripts/first_break/` and
-  `results/first_break/`: the sand audit, grouped hold-outs, the run without
-  within-well scaling (0.28, 11 of 11 wells) and the figure code. The
-  manuscript itself is not in the repository.
-- Build tools for the manuscript added in `scripts/first_break/build/`: the
-  Word builder (submission file, title page with Word's own count, reading
-  copy), the supplement builder, a page-by-page two-column layout proof on a
-  baseline grid, and checks of column alignment and page turns.
+- Further checks added in `scripts/first_break/` and `results/first_break/`:
+  the sand audit, grouped hold-outs, the run without within-well scaling
+  (0.28, 11 of 11 wells) and the figure code.

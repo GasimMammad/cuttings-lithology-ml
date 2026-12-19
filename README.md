@@ -30,7 +30,7 @@ cuttings moves along the hole, weakly but in all eleven wells.*
 | Can photographs place stratigraphic tops in an unseen well? | No. Median error 65 m against 43 m for the nearest offset well | [v10 S](docs/results/V10_RESULTS.md) |
 | What is the vertical resolution of cuttings? | Could not be measured with these wells | [v10 R](docs/results/V10_RESULTS.md) |
 | Does it hold in wells never used in training? | **Yes, in two new wells of block 34/8.** Frozen models followed Tertiary Si/Al (+0.44 in 34/8-1, +0.41 in 34/8-4 S), where mean colour failed (0.05, 0.00). Below the Cretaceous they followed the machine-transcribed mud-log sand fraction (+0.44, +0.40): label-blinded, but the model was chosen after its Si/Al fit in those wells was seen. Same block, project and laboratory, so transfer elsewhere is untested | [v11](docs/results/V11_RESULTS.md), [v12](docs/results/V12_RESULTS.md) |
-| Does a bag hold the sand its well logged? | Usually. In an exploratory audit, 12 of 14 gamma-ray sand candidates gave bags with higher Si/Al than nearby shale; both failures are in 34/7-6, where the bags from a logged 64 m sand hold claystone | [sand audit rule](scripts/first_break/analysis/SAND_AUDIT_RULE.md), `results/first_break/` |
+| Does a bag hold the sand its well logged? | Usually. In an exploratory audit, 12 of 14 gamma-ray sand candidates gave bags with higher Si/Al than nearby shale; both failures are in 34/7-6, where the bags from a logged 64 m sand hold claystone | [sand audit rule](scripts/checks/SAND_AUDIT_RULE.md), `results/first_break/` |
 | Do the cuttings bear on the origin of the sands (sinkites)? | No evidence for; limited compositional evidence against a glauconitic Utsira source. The decisive test is age, and no sidewall cores exist | [v6](docs/results/V6_RESULTS.md) |
 
 **Limits that apply throughout.** Eleven wells from two areas, used in every
@@ -69,11 +69,11 @@ Plans, results and notes are indexed in [docs/](docs/README.md).
 │   ├── 01_ … 24_              dissertation (v1)
 │   ├── 25_ … 72_              follow-up (v2 to v10)
 │   ├── v11/, v12/             blind test in two new wells (frozen copies)
-│   ├── first_break/           further checks and figure code
+│   ├── checks/                further checks (sand audit, grouped hold-outs, scaling)
 │   └── verify_frozen.py       checks the frozen copies against their SHA-256 records
 ├── results/                   tables and figures quoted in the results files
 │   ├── v2/ … v12/
-│   └── first_break/           sand audit, grouped hold-outs and other checks
+│   └── checks/                sand audit, grouped hold-outs and other checks
 └── docs/
     ├── plans/                 one plan per round, written before the run
     ├── results/               one results file per round, with the review
@@ -120,7 +120,7 @@ Scripts write to `WORK_DIR`; the files that the results quote are copied to
 | v10, stratigraphic tops and step response | `70` to `72` | `results/v10/` |
 | v11, frozen models in two new wells, against XRF | `v11/` | `results/v11/` |
 | v12, the same wells against mud-log sand and cores | `v12/` | `results/v12/` |
-| Further checks (sand audit, grouped hold-outs, scaling) | `first_break/analysis/` | `results/first_break/` |
+| Further checks (sand audit, grouped hold-outs, scaling) | `checks/` | `results/checks/` |
 
 Two steps cannot be rerun from code alone: the readings of the mud-log
 tiles (see [Use of AI](#use-of-ai)), saved in `results/v7/step3/readers/`,
@@ -131,8 +131,8 @@ in `scripts/ocr.swift`.
 The v11 and v12 scripts are the frozen copies as run. They were run from a
 working folder outside the repository, so the paths inside them point there
 (inputs under `WORK_DIR`), and they are kept unchanged so that their hashes
-still match. The figure scripts in `scripts/first_break/figures/` read the
-photographs from the data drive.
+still match. The scripts in `scripts/checks/` read their inputs from the same
+working folder.
 
 ## Use of AI
 

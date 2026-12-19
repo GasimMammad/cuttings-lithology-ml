@@ -89,6 +89,6 @@ then code, then a single run, then the write-up.
 
 - v11 and v12 code, plans, hash records and derived tables added, with
   `scripts/verify_frozen.py` to check the copies against the records.
-- Further checks added in `scripts/first_break/` and `results/first_break/`:
+- Further checks added in `scripts/checks/` and `results/checks/`:
   the sand audit, grouped hold-outs, the run without within-well scaling
-  (0.28, 11 of 11 wells) and the figure code.
+  (0.28, 11 of 11 wells).
